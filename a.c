@@ -1,5 +1,5 @@
 #include<stdio.h>
 int main(){
-    peintf("Hwllo world\n");
+    peintf("Hello world \n");
     return 0;
 }
